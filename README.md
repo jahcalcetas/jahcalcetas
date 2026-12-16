@@ -1,13 +1,7 @@
-
 <div align="center">
-
-# `⚡ JAH OS // v1.0`
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=FFE600&center=true&vCenter=true&width=500&lines=Initializing+JAH+OS...;System+Online;Frontend+Engineer;UI%2FUX+Enthusiast;Build.+Break.+Debug.+Repeat.)
-
-![Status](https://img.shields.io/badge/SYSTEM-ONLINE-FFE600?style=for-the-badge&labelColor=0D1117)
-![Availability](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-FFE600?style=for-the-badge&labelColor=0D1117)
-
+  <img src="./assets/matrix-banner.svg" 
+       alt="JAH OS Matrix Banner" 
+       width="100%" />
 </div>
 
 ---

@@ -1,59 +1,82 @@
 
-<h1 align="center">Hi, I'm Rica Janine! ✨</h1>
+<div align="center">
 
-<p align="center">
-  Frontend Engineer • UI/UX Enthusiast • Microsoft Certified
-</p>
+# `⚡ JAH OS // v1.0`
 
-<p align="center">
-  Turning ideas into beautiful, functional digital experiences.
-</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=FFE600&center=true&vCenter=true&width=500&lines=Initializing+JAH+OS...;System+Online;Frontend+Engineer;UI%2FUX+Enthusiast;Build.+Break.+Debug.+Repeat.)
 
-<p align="center">
-  <a href="https://jahcalcetas.github.io/jahcalcetasva-portfolio/">
-    <img src="https://img.shields.io/badge/Explore_My_Portfolio-A78BFA?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+![Status](https://img.shields.io/badge/SYSTEM-ONLINE-FFE600?style=for-the-badge&labelColor=0D1117)
+![Availability](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-FFE600?style=for-the-badge&labelColor=0D1117)
+
+</div>
 
 ---
 
-## 🌷 About Me
+## `> whoami`
 
-- 💻 Detail-oriented Frontend Engineer
-- 🎨 Passionate about UI/UX and responsive web design
-- ⚙️ Expanding my expertise in full-stack development
-- 🎓 BS Information Communication Technology, Cum Laude
-- ☁️ Microsoft Certified: AZ-900 and AI-900
-- 🌱 Always learning and exploring new technologies
+```typescript
+const developer = {
+    name: "Rica Janine Calcetas",
+    role: "Frontend Engineer",
+    location: "Philippines",
+    interests: ["UI/UX", "Web Development", "Automation"],
+    learning: "Full-Stack Development",
+    certifications: ["AZ-900", "AI-900"],
+    motto: "Build. Break. Debug. Repeat."
+};
+```
 
-## 🛠️ Tech Stack
+## `> ls ./tech-stack`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,git,github,vscode,azure"/>
-</p>
+![Angular](https://img.shields.io/badge/Angular-0D1117?style=for-the-badge&logo=angular&logoColor=FFE600)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=FFE600)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=FFE600)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=FFE600)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css&logoColor=FFE600)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FFE600)
+![VSCode](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logoColor=FFE600)
 
-## 💻 Featured Projects
+---
+
+## `> ls ./projects`
 
 | Project | Description |
-| --- | --- |
-| [Interactive Portfolio](https://github.com/jahcalcetas/jahcalcetasva-portfolio) | A responsive, book-style Angular portfolio |
+|---|---|
+| [Interactive Portfolio](https://github.com/jahcalcetas/jahcalcetasva-portfolio) | Book-inspired Angular portfolio |
 | [PLNR Studio](https://github.com/jahcalcetas/plnr-studio-task-dashboard) | Task management dashboard |
-| [Advice Generator](https://github.com/jahcalcetas/random-advice-generator) | Random advice generator application |
+| [Advice Generator](https://github.com/jahcalcetas/random-advice-generator) | Random advice generator |
 
-## 🏅 Certifications
+## `> cat credentials.log`
 
-![AZ-900](https://img.shields.io/badge/AZ--900-Azure_Fundamentals-0078D4?style=flat-square)
+- [x] Microsoft Certified: Azure Fundamentals
+- [x] Microsoft Certified: Azure AI Fundamentals
+- [x] BS Information Communication Technology — Cum Laude
+- [ ] Next achievement loading...
 
-![AI-900](https://img.shields.io/badge/AI--900-Azure_AI_Fundamentals-8B5CF6?style=flat-square)
+## `> git stats`
 
-## 📊 GitHub Activity
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jahcalcetas&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jahcalcetas&show_icons=true&bg_color=0D1117&title_color=FFE600&text_color=FFE600&icon_color=FFE600&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=jahcalcetas&background=0D1117&ring=FFE600&fire=FFE600&currStreakLabel=FFE600&sideLabels=FFE600&currStreakNum=FFE600&sideNums=FFE600&hide_border=true)
+
+</div>
+
+## `> connect`
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ACCESS_GRANTED-FFE600?style=for-the-badge&logo=github&logoColor=0D1117)](https://jahcalcetas.github.io/jahcalcetasva-portfolio/)
+
+</div>
 
 ---
 
-<p align="center">
-  ✨ Always learning. Always building. ✨
-</p>
+<div align="center">
+
+`while(alive) { learn(); build(); repeat(); }`
+
+**SYSTEM ACTIVE // END OF TRANSMISSION**
+
+</div>

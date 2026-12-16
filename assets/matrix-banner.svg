@@ -1,0 +1,47 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
+  <defs>
+    <pattern id="matrix" width="90" height="160" patternUnits="userSpaceOnUse">
+      <g fill="#FFE600" font-family="monospace" font-size="14" opacity="0.3">
+        <text x="5" y="20">1 0 1 0 1</text>
+        <text x="5" y="40">0 1 0 1 0</text>
+        <text x="5" y="60">1 1 0 0 1</text>
+        <text x="5" y="80">0 0 1 1 0</text>
+        <text x="5" y="100">1 0 1 1 0</text>
+        <text x="5" y="120">0 1 0 0 1</text>
+        <text x="5" y="140">1 1 0 1 0</text>
+      </g>
+      <animateTransform attributeName="patternTransform"
+        type="translate" from="0 -160" to="0 0"
+        dur="5s" repeatCount="indefinite"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="240" rx="12" fill="#050500"/>
+  <rect width="900" height="240" rx="12" fill="url(#matrix)"/>
+
+  <rect x="110" y="30" width="680" height="180"
+    rx="10" fill="#050500" opacity="0.95"
+    stroke="#FFE600" stroke-width="1"/>
+
+  <g text-anchor="middle" font-family="monospace">
+    <text x="450" y="65" fill="#FFE600" font-size="15"
+      letter-spacing="5">
+      [ ACCESS GRANTED ]
+    </text>
+
+    <text x="450" y="120" fill="#FFE600" font-size="42"
+      font-weight="bold">
+      JAHCALCETAS_
+    </text>
+
+    <text x="450" y="153" fill="#FFFFFF" font-size="18">
+      FRONTEND ENGINEER
+    </text>
+
+    <text x="450" y="185" fill="#FFE600" font-size="13"
+      letter-spacing="2">
+      BUILD. BREAK. DEBUG. REPEAT.
+    </text>
+  </g>
+</svg>

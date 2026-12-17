@@ -34,11 +34,13 @@ const developer = {
 
 ## `> ls ./projects`
 
-| Project | Description |
-|---|---|
-| [Interactive Portfolio](https://github.com/jahcalcetas/jahcalcetasva-portfolio) | Book-inspired Angular portfolio |
-| [PLNR Studio](https://github.com/jahcalcetas/plnr-studio-task-dashboard) | Task management dashboard |
-| [Advice Generator](https://github.com/jahcalcetas/random-advice-generator) | Random advice generator |
+| Project | Description | Tech Stack |
+|---|---|---|
+| [iHatid](https://github.com/jahcalcetas/ihatid) | Email automation & assistance platform | Angular, Gmail API, Google OAuth |
+| [iTala](https://github.com/jahcalcetas/itala) | Personal finance & savings management PWA | Angular, Firebase, TypeScript |
+| [Interactive Portfolio](https://github.com/jahcalcetas/jahcalcetasva-portfolio) | Book-inspired interactive portfolio | Angular, SCSS |
+| [PLNR Studio](https://github.com/jahcalcetas/plnr-studio-task-dashboard) | Task management dashboard | |
+| [Advice Generator](https://github.com/jahcalcetas/random-advice-generator) | Random advice generator | |
 
 ## `> cat credentials.log`
 

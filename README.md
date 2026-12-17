@@ -29,6 +29,11 @@ const developer = {
 ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css&logoColor=FFE600)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FFE600)
 ![VSCode](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logoColor=FFE600)
+![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=FFE600)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=FFE600)
+![Gmail API](https://img.shields.io/badge/Gmail_API-0D1117?style=for-the-badge&logo=gmail&logoColor=FFE600)
+![SCSS](https://img.shields.io/badge/SCSS-0D1117?style=for-the-badge&logo=sass&logoColor=FFE600)
+![PWA](https://img.shields.io/badge/PWA-0D1117?style=for-the-badge&logo=pwa&logoColor=FFE600)
 
 ---
 

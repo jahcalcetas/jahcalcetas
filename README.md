@@ -43,7 +43,7 @@ const developer = {
 |---|---|---|
 | [iHatid](https://github.com/jahcalcetas/ihatid) | Email automation & assistance platform | Angular, Gmail API, Google OAuth |
 | [iTala](https://github.com/jahcalcetas/itala) | Personal finance & savings management PWA | Angular, Firebase, TypeScript |
-| [Interactive Portfolio](https://github.com/jahcalcetas/jahcalcetasva-portfolio) | Book-inspired interactive portfolio | Angular, SCSS |
+| [VA Portfolio](https://github.com/jahcalcetas/jahcalcetasva-portfolio) | Book-inspired interactive portfolio | Angular, SCSS |
 | [PLNR Studio](https://github.com/jahcalcetas/plnr-studio-task-dashboard) | Task management dashboard | |
 | [Advice Generator](https://github.com/jahcalcetas/random-advice-generator) | Random advice generator | |
 
